@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrícula</title>
+</head>
+<body>
+    <form action="salvar.php" method="post">
+    Tipo:
+    <select name="tipo" required>
+        <option value="">Selecione</option>
+        <option value="professor">Professor</option>
+        <option value="aluno">Aluno</option>
+    </select>
+    <br><br>
+    Nome:
+    <input type="tetx" name="name" required>
+    <br><br>
+    Email:
+    <input type="email" name="email" required>
+    <br><br>
+    Disciplina (para professores):
+     <input type="tetx" name="disciplina">
+     <br><br>
+     Matrícula (para alunos):
+      <input type="tetx" name="matricula">
+      <br><br>
+
+      <button type="submit">Salvar</button>
+      </form>
+</body>
+</html>
